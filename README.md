@@ -1,4 +1,4 @@
-# Skills
+# Harness
 
 > **AI agents:** If you were asked to install these skills, read [INSTALL.md](INSTALL.md) and follow it step by step.
 
@@ -9,7 +9,7 @@ Meine Basis-Skills für jeden KI-Coding-Agenten (Claude Code, Codex, Cursor, Gem
 Diesen Satz in den Agenten kopieren:
 
 ```
-Installiere meine Skills: Lies https://raw.githubusercontent.com/EywaSahbi/Skills/main/INSTALL.md und befolge die Anleitung.
+Installiere meine Skills: Lies https://raw.githubusercontent.com/EywaSahbi/Harness/main/INSTALL.md und befolge die Anleitung.
 ```
 
 Danach den Agenten neu starten. Nutzt du auf dem Rechner mehrere Agenten, gibst du den Satz in jedem einmal ein.
@@ -25,7 +25,7 @@ Danach den Agenten neu starten. Nutzt du auf dem Rechner mehrere Agenten, gibst 
 | Deep Research | `/research`: gründliche Web-Recherche mit mehreren Agenten |
 | claude-md-management | Hält CLAUDE.md-Dateien sauber (nur Claude Code) |
 
-**Optional** (nur auf Zuruf, z. B. „installiere zusätzlich ui-ux-pro-max aus meinem Skills-Repo“): ui-ux-pro-max, context-engineering, marketing-skills, trading.
+**Optional** (nur auf Zuruf, z. B. „installiere zusätzlich ui-ux-pro-max aus meinem Harness-Repo“): ui-ux-pro-max, context-engineering, marketing-skills, trading.
 
 ## Updates
 
