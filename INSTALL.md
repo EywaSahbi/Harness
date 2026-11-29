@@ -1,12 +1,12 @@
-# Install these skills (instructions for AI coding agents)
+# Set up this harness (instructions for AI coding agents)
 
-You are an AI coding agent: Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot, OpenCode, Antigravity, Windsurf or similar. The user wants the skills below installed in **your** harness at user level, so they work in every project, and kept up to date automatically. Work through the steps in order. Talk to the user in the language they wrote to you in.
+You are an AI coding agent: Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot, OpenCode, Antigravity, Windsurf or similar. The user wants the components below (skills, plugins and MCP servers) installed in **your** harness at user level, so they work in every project, and kept up to date automatically. Work through the steps in order. Talk to the user in the language they wrote to you in.
 
 ## Rules
 
 - Install only from the sources listed in this file. Skip extras that an upstream README suggests.
 - Install at user level (global). Don't add files to the project you were started in.
-- If a skill is already installed, from any source, keep it and don't add a second copy.
+- If a component is already installed, from any source, keep it and don't add a second copy.
 - Before you start, tell the user in one short list what you will install. Then go ahead without asking. Ask only when something needs the user: a browser login, admin rights, or a prerequisite you cannot install yourself.
 - If a step fails, carry on with the others and report the failure at the end. Never work around a permission prompt or a security block. Tell the user what you need instead.
 - Never write tokens or API keys into files or into the chat.
@@ -22,9 +22,9 @@ You are an AI coding agent: Claude Code, Codex, Cursor, Gemini CLI, GitHub Copil
 3. If something is missing, install it if you can: winget on Windows, brew on macOS, apt or dnf on Linux. Otherwise give the user the exact command, then do every step that doesn't need it.
 4. In Claude Code, `claude` may not be on PATH, for example when it runs as the VS Code extension. Look for the binary in `~/.vscode/extensions/anthropic.claude-code-*/resources/native-binary/` (`claude.exe` on Windows). If you can't find it, give the user the matching `/plugin install …` command to type.
 
-## Step 2: Install the skills
+## Step 2: Install the components
 
-| # | Skill | What it does | Source |
+| # | Component | What it does | Source |
 |---|---|---|---|
 | 1 | Superpowers | Brainstorm, plan, TDD and review workflow; systematic debugging | `obra/superpowers` |
 | 2 | frontend-design | Distinctive UIs instead of the generic AI look | `anthropics/skills` |
@@ -101,7 +101,7 @@ This one has a separate variant for each harness. Follow upstream at https://git
    - skipped (already there)
    - failed, and why
    - what the user still has to do
-3. Remind the user to restart the harness so it loads the new skills.
+3. Remind the user to restart the harness so it loads the new components.
 
 ## Optional extras (only when the user asks for them)
 

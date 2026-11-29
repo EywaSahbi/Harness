@@ -1,40 +1,40 @@
 # Harness
 
-> **AI agents:** If you were asked to install these skills, read [INSTALL.md](INSTALL.md) and follow it step by step.
+> **AI agents:** If you were asked to set up this harness, read [INSTALL.md](INSTALL.md) and follow it step by step.
 
-Meine Basis-Skills für jeden KI-Coding-Agenten (Claude Code, Codex, Cursor, Gemini CLI, Copilot, OpenCode …). Das Repo enthält keine Kopien, nur die Anleitung. Der Agent holt alles direkt aus den Original-Repos, deshalb ist es immer aktuell.
+My preconfigured harness for any AI coding agent (Claude Code, Codex, Cursor, Gemini CLI, Copilot, OpenCode …): the skills, plugins and MCP servers I want on every machine, plus a daily update job. The repo holds no copies, only the setup instructions. The agent pulls everything straight from the upstream repos, so it is always current.
 
-## Neuer Rechner
+## New machine
 
-Diesen Satz in den Agenten kopieren:
+Paste this sentence into your agent:
 
 ```
-Installiere meine Skills: Lies https://raw.githubusercontent.com/EywaSahbi/Harness/main/INSTALL.md und befolge die Anleitung.
+Set up my harness: read https://raw.githubusercontent.com/EywaSahbi/Harness/main/INSTALL.md and follow the instructions.
 ```
 
-Danach den Agenten neu starten. Nutzt du auf dem Rechner mehrere Agenten, gibst du den Satz in jedem einmal ein.
+Then restart the agent. If you use several agents on the machine, paste the sentence into each one once.
 
-## Was installiert wird
+## What gets installed
 
-| Skill | Wofür |
+| Component | What it's for |
 |---|---|
-| Superpowers | Erst planen, dann bauen: Brainstorming, Plan, Tests, Review, systematisches Debugging |
-| frontend-design | Oberflächen mit eigenem Stil statt KI-Einheitslook |
-| Karpathy-Guidelines | Weniger Overengineering, gezielte Änderungen, Ergebnis prüfen |
-| Context7 | Aktuelle Doku zu Bibliotheken statt veraltetem Wissen |
-| Deep Research | `/research`: gründliche Web-Recherche mit mehreren Agenten |
-| claude-md-management | Hält CLAUDE.md-Dateien sauber (nur Claude Code) |
+| Superpowers | Plan first, then build: brainstorming, plans, tests, review, systematic debugging |
+| frontend-design | UIs with their own style instead of the generic AI look |
+| Karpathy guidelines | Less overengineering, targeted changes, verified results |
+| Context7 | Current library docs instead of outdated knowledge |
+| Deep Research | `/research`: thorough web research with several agents |
+| claude-md-management | Keeps CLAUDE.md files clean (Claude Code only) |
 
-**Optional** (nur auf Zuruf, z. B. „installiere zusätzlich ui-ux-pro-max aus meinem Harness-Repo“): ui-ux-pro-max, context-engineering, marketing-skills, trading.
+**Optional** (only on request, for example "also install ui-ux-pro-max from my Harness repo"): ui-ux-pro-max, context-engineering, marketing-skills, trading.
 
 ## Updates
 
-Der Agent richtet beim Installieren einen täglichen Job ein, der alle Skills aus den Original-Repos aktualisiert. Plugins aus dem offiziellen Claude-Katalog aktualisieren sich ohnehin selbst. Das Protokoll liegt in `~/.agents/update-skills.log`.
+During setup the agent creates a daily job that updates every component from its upstream repo. Plugins from the official Claude catalog update themselves anyway. The log is at `~/.agents/update-skills.log`.
 
-## Liste ändern
+## Changing the setup
 
-Nur [INSTALL.md](INSTALL.md) bearbeiten: Zeile in der Tabelle ergänzen und kurz schreiben, wie installiert wird. Danach committen und pushen.
+Add the component to the table in [INSTALL.md](INSTALL.md) and write a short note on how to install it. Add the matching row to the table above. Then commit and push.
 
-## Sicherheit
+## Security
 
-Der Agent führt aus, was in INSTALL.md steht. Gib ihm deshalb nur dieses Repo und lass niemand anderen hineinschreiben.
+The agent runs whatever INSTALL.md says. Only point it at this repo, and don't let anyone else write to it.
