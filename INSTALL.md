@@ -105,7 +105,7 @@ This one has a separate variant for each harness. Follow upstream at https://git
 
 ## Optional extras (only when the user asks for them)
 
-Install them the same way. Use a native plugin where the repo offers one for your harness, otherwise `npx -y skills add <repo> -g -a <agent-id> -y`.
+Install them the same way. Use a native plugin where the repo offers one for your harness, otherwise `npx -y skills add <repo> -g -a <agent-id> -y`. Where a package has its own section below, follow that section instead.
 
 | Package | Source | What it does |
 |---|---|---|
@@ -113,3 +113,23 @@ Install them the same way. Use a native plugin where the repo offers one for you
 | context-engineering | `muratcankoylan/agent-skills-for-context-engineering` | Context and multi-agent patterns |
 | marketing-skills | `coreyhaines31/marketingskills` | Copywriting, SEO, ads, CRO |
 | trading | `tradermonty/claude-trading-skills` | Market and stock analysis |
+| watermarks-remover | `guillaumemeyer/watermarks-remover` | Strips AI provenance marks (invisible Unicode, C2PA/EXIF metadata, text watermarks) from content you own |
+
+### watermarks-remover
+
+It ships two skills. `remove-ai-marks` is the full one and needs a local HTTP service. `clean-user-facing-text` handles text only and works on its own.
+
+- **Claude Code:** install the plugin from the repo's own marketplace:
+
+  ```bash
+  claude plugin marketplace add guillaumemeyer/watermarks-remover
+  claude plugin install watermarks-remover@watermarks-remover
+  ```
+
+  The plugin also adds a hook that checks every file the agent writes and reports AI marks it finds. Leave the hook in its default `check` mode, which never changes files. The hook needs Python 3.10 or newer.
+
+  This marketplace doesn't update itself. Add both of these to the daily job from Step 3:
+  1. `claude plugin marketplace update watermarks-remover`
+  2. `claude plugin update watermarks-remover@watermarks-remover`
+- **Other harnesses:** `npx -y skills add guillaumemeyer/watermarks-remover -g -a <agent-id> -y`. If that fails, follow upstream at https://github.com/guillaumemeyer/watermarks-remover#install-agent-skill.
+- **Service:** don't set it up. Tell the user that `remove-ai-marks` only works once they start the service themselves, as described upstream, and that `clean-user-facing-text` works without it.

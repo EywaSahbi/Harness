@@ -25,7 +25,7 @@ Then restart the agent. If you use several agents on the machine, paste the sent
 | Deep Research | `/research`: thorough web research with several agents |
 | claude-md-management | Keeps CLAUDE.md files clean (Claude Code only) |
 
-**Optional** (only on request, for example "also install ui-ux-pro-max from my Harness repo"): ui-ux-pro-max, context-engineering, marketing-skills, trading.
+**Optional** (only on request, for example "also install ui-ux-pro-max from my Harness repo"): ui-ux-pro-max, context-engineering, marketing-skills, trading, watermarks-remover.
 
 ## Updates
 
